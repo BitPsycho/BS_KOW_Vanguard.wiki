@@ -48,7 +48,7 @@ Please do remember we are in BETA mode and issues might still exist.  Do not hes
 
 ## How to install in Battle Scribe
 
-Download the compiled data file from our latest [release](https://github.com/BitPsycho/BS_KOW_Vanguard/releases) to your local device.
+Download the compiled data file ( asset with extension '.bsr' ) from our latest [release](https://github.com/BitPsycho/BS_KOW_Vanguard/releases) to your local device.
 
 To use this file:
 
