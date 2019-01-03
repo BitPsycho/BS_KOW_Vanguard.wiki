@@ -1,4 +1,4 @@
-# Development Guidelines
+# Guidelines for development of BattleScribe data files
 
 ## Introduction
 
