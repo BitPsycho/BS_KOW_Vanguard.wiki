@@ -43,6 +43,10 @@ Included warbands
 * Nightstalkers
 * Northern Alliance
 * Gobbo's
+* Orcs
+* Dwarfs
+* Elves
+* Undead
 
 Please do remember we are in BETA mode and issues might still exist.  Do not hesistate to log any issues you encounter via the issue tracker of this GIT project.
 
@@ -65,7 +69,26 @@ Open the BS roster editor tool.
 Do let us know if you want to contribute ... we always can use some additional help.
 Found an issue ?  Do not hesitate to contact us or (even better) create an issue right here on our Git project.
 
+## Donate
+
+If you like our work and want to express your appreciation and/or support further development/maintenance then please feel free to donate whatever you can spare via any of the following crypto currencies:
+
+* Bitcoin (BTC)
+
+17ppNf4RcbcDDb24ZDbx392MfuzuSy6pPb
+
+* Litecoin (LTC)
+
+LTwBduDTFBrQuRwMzY7ARYRsvqfnpCuCPF
+
+* Groestlcoin (GRS)
+
+Fn4JWToQMv39dny8SNdtDquBfRwycy2Jia
+
+
+Thanks !
+
 ## Contributors
 
-* BitPsycho aka 'Da Madz Gobbo' - warbands: Gobbo's, Abyss
+* BitPsycho aka 'Da Madz Gobbo' - favourite warbands: Gobbo's, Abyss
 
