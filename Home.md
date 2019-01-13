@@ -47,6 +47,11 @@ Included warbands
 * Dwarfs
 * Elves
 * Undead
+* Abyssal Dwarfs
+* Forces Of Nature
+* Empire of Dust
+* Ogres
+* The Trident Realms
 
 Please do remember we are in BETA mode and issues might still exist.  Do not hesistate to log any issues you encounter via the issue tracker of this GIT project.
 
@@ -91,4 +96,5 @@ Thanks !
 ## Contributors
 
 * BitPsycho aka 'Da Madz Gobbo' - favourite warbands: Gobbo's, Abyss
+* Mautibusu
 
